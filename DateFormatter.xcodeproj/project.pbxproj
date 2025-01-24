@@ -8,11 +8,17 @@
 
 /* Begin PBXBuildFile section */
 		F28582D02BA605D200031DFD /* DateFormatter.h in Headers */ = {isa = PBXBuildFile; fileRef = F28582CF2BA605D200031DFD /* DateFormatter.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F28582D92BA6060E00031DFD /* DateFormatFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F28582D62BA6060E00031DFD /* DateFormatFactory.swift */; };
+		F28582DA2BA6060E00031DFD /* DateFormate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F28582D72BA6060E00031DFD /* DateFormate.swift */; };
+		F28582DB2BA6060E00031DFD /* Date+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = F28582D82BA6060E00031DFD /* Date+Extension.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		F28582CC2BA605D200031DFD /* DateFormatter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = DateFormatter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		F28582CF2BA605D200031DFD /* DateFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DateFormatter.h; sourceTree = "<group>"; };
+		F28582D62BA6060E00031DFD /* DateFormatFactory.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DateFormatFactory.swift; sourceTree = "<group>"; };
+		F28582D72BA6060E00031DFD /* DateFormate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DateFormate.swift; sourceTree = "<group>"; };
+		F28582D82BA6060E00031DFD /* Date+Extension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Date+Extension.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -46,6 +52,9 @@
 			isa = PBXGroup;
 			children = (
 				F28582CF2BA605D200031DFD /* DateFormatter.h */,
+				F28582D82BA6060E00031DFD /* Date+Extension.swift */,
+				F28582D72BA6060E00031DFD /* DateFormate.swift */,
+				F28582D62BA6060E00031DFD /* DateFormatFactory.swift */,
 			);
 			path = DateFormatter;
 			sourceTree = "<group>";
@@ -93,6 +102,7 @@
 				TargetAttributes = {
 					F28582CB2BA605D200031DFD = {
 						CreatedOnToolsVersion = 15.0;
+						LastSwiftMigration = 1500;
 					};
 				};
 			};
@@ -129,6 +139,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F28582DA2BA6060E00031DFD /* DateFormate.swift in Sources */,
+				F28582D92BA6060E00031DFD /* DateFormatFactory.swift in Sources */,
+				F28582DB2BA6060E00031DFD /* Date+Extension.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -263,6 +276,7 @@
 		F28582D42BA605D200031DFD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEFINES_MODULE = YES;
@@ -286,6 +300,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -294,6 +309,7 @@
 		F28582D52BA605D200031DFD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEFINES_MODULE = YES;
